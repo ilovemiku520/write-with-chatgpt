@@ -1,0 +1,15 @@
+# Keep writing rounds in a private directory outside this repository.
+/round-*/
+/local.json
+/request.md
+/received/
+/reply*.txt
+/brief.md
+/method.md
+/results.md
+/sources.md
+/draft.md
+.env
+.env.*
+__pycache__/
+*.py[cod]

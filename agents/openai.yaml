@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write with ChatGPT"
+  short_description: "Let ChatGPT write from Codex methods and results"
+  default_prompt: "Use $write-with-chatgpt to prepare my method and results separately, have ChatGPT write the article, and check the returned draft against my evidence."
